@@ -1,0 +1,143 @@
+{
+  "heading": "G9_Sentence Structure",
+  "topics": [
+    {
+      "heading": "Sentence Structure",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Which of the following sentences is a complex sentence that shows a cause-and-effect relationship?"
+    ],
+    "options": [
+      { "text": "The gate was locked, and we had to wait outside." },
+      { "text": "He missed the train, so he took a taxi instead." },
+      { "text": "Because he missed the train, he had to take a taxi." },
+      { "text": "He missed the train and took a taxi home." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Which of the following best identifies the structure of the sentence below?<br>\"The engine roared to life, and the plane took off while the passengers gripped their seats.\""
+    ],
+    "options": [
+      { "text": "Simple sentence" },
+      { "text": "Compound sentence" },
+      { "text": "Complex sentence" },
+      { "text": "Compound-complex sentence" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Which part of the following sentence is a dependent clause?<br>Although the team practised for weeks, they lost the final match."
+    ],
+    "options": [
+      { "text": "the team practised for weeks" },
+      { "text": "they lost the final match" },
+      { "text": "Although the team practised for weeks" },
+      { "text": "the final match" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "What makes the following sentence a compound sentence?<br>He turned off the lights, and she locked the door."
+    ],
+    "options": [
+      { "text": "It has one subject but multiple verbs." },
+      { "text": "It has one independent clause and one dependent clause." },
+      { "text": "It includes two independent clauses joined by a coordinating conjunction." },
+      { "text": "It uses a subordinating conjunction to show contrast." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Which of the following is NOT a feature of a compound-complex sentence?"
+    ],
+    "options": [
+      { "text": "It contains at least two independent clauses." },
+      { "text": "It uses only subordinating conjunctions." },
+      { "text": "It contains at least one dependent clause." },
+      { "text": "It combines elements of both compound and complex sentences." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Which of the following is a simple sentence?"
+    ],
+    "options": [
+      { "text": "The girl ran across the field and waved to her teammates." },
+      { "text": "The girl, despite her exhaustion, sprinted across the track with determination." },
+      { "text": "The girl ran, and she waved at the crowd." },
+      { "text": "After she won the race, the girl waved to her coach." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Which sentence includes both a coordinating and a subordinating conjunction, making it a compound-complex sentence?"
+    ],
+    "options": [
+      { "text": "He stayed late because the project was unfinished." },
+      { "text": "The meeting ended, and everyone left quickly." },
+      { "text": "Since the train was delayed, she missed the interview." },
+      { "text": "Although he was tired, he stayed late, and he finished the report." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Which of the following sentences contains a dependent clause and is therefore complex?"
+    ],
+    "options": [
+      { "text": "The cat chased the mouse, and the dog barked." },
+      { "text": "The student who studies consistently usually scores well." },
+      { "text": "She enjoys painting, and she often exhibits her work." },
+      { "text": "He opened the door and stepped outside into the snow." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Which of the following is a compound sentence that shows contrast?"
+    ],
+    "options": [
+      { "text": "He trained hard, but he didn’t qualify for the finals." },
+      { "text": "The game was intense, and the crowd was loud." },
+      { "text": "When the game ended, the team celebrated." },
+      { "text": "Although he was nervous, he performed flawlessly." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "What identifies the sentence below as a complex sentence?<br>If you listen carefully, you’ll hear the birds singing in the distance."
+    ],
+    "options": [
+      { "text": "It uses two coordinating conjunctions to join two full clauses." },
+      { "text": "It includes one independent clause and one dependent clause linked by a subordinating conjunction." },
+      { "text": "It contains two independent clauses separated by a semicolon." },
+      { "text": "It uses a relative clause to describe the subject." }
+    ],
+    "answer": 1
+  }
+]
+
+
+
+    }
+  ]
+}
